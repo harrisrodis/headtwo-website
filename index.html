@@ -4,162 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Head Two</title>
-<meta name="description" content="Head Two makes tools for a sharper mind and a clearer path to where you're headed. Productivity apps and maths games for people who like to think.">
-<meta property="og:title" content="Head Two">
-<meta property="og:description" content="Tools for a sharper mind and a clearer path to where you're headed.">
-<link rel="icon" href="assets/alpha-squared-icon.svg" type="image/svg+xml">
+<meta name="description" content="Tools for a sharper mind and a clearer path to where you're headed.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#fff; --fg:#222; --muted:#777; --line:#222; --soft:#f2f2f2; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#eee; --muted:#888; --line:#eee; --soft:#1c1c1c; } }
+  :root { --bg:#fff; --fg:#222; --muted:#888; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#eee; --muted:#777; } }
   * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; }
-  body { background:var(--bg); color:var(--fg); font:400 15px/1.7 "JetBrains Mono", ui-monospace, monospace; -webkit-font-smoothing:antialiased; }
-  a { color:inherit; }
-  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
-  header { border-bottom:2px solid var(--line); }
-  header .wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
-  .brand { font-weight:700; text-decoration:none; letter-spacing:-.02em; display:flex; align-items:center; gap:10px; }
-  .mark { display:inline-grid; place-items:center; width:26px; height:26px; background:var(--fg); color:var(--bg); border-radius:4px; font-size:13px; }
-  nav a { text-decoration:none; margin-left:24px; font-size:13px; color:var(--muted); }
-  nav a:hover { color:var(--fg); }
-  section { padding:88px 0; border-bottom:1px solid var(--line); }
-  .label { font-size:12px; text-transform:uppercase; letter-spacing:.14em; color:var(--muted); margin-bottom:24px; }
-  .label::before { content:"// "; }
-  h1 { font-size:clamp(34px,6vw,64px); line-height:1.08; letter-spacing:-.04em; font-weight:700; max-width:14ch; }
-  h2 { font-size:clamp(24px,3.4vw,36px); line-height:1.15; letter-spacing:-.03em; font-weight:700; margin-bottom:20px; }
-  h3 { font-size:18px; font-weight:700; letter-spacing:-.02em; }
-  p { max-width:62ch; }
-  .lead { margin-top:28px; font-size:17px; color:var(--muted); }
-  .cursor { display:inline-block; width:.55em; height:.9em; background:var(--fg); vertical-align:-.05em; margin-left:.1em; animation:blink 1.1s steps(1) infinite; }
+  html, body { height:100%; }
+  body { background:var(--bg); color:var(--fg); font:400 15px/1.7 "JetBrains Mono", ui-monospace, monospace;
+         display:flex; flex-direction:column; justify-content:space-between; padding:32px 24px; }
+  main { max-width:560px; margin:auto 0; padding-left:max(0px, calc((100vw - 960px) / 2)); }
+  h1 { font-size:20px; font-weight:700; letter-spacing:-.02em; margin-bottom:16px; }
+  p { color:var(--muted); }
+  .cursor { display:inline-block; width:.55em; height:1em; background:var(--fg); vertical-align:-.15em; margin-left:.2em; animation:blink 1.1s steps(1) infinite; }
   @keyframes blink { 50% { opacity:0; } }
-  .pillars { display:grid; grid-template-columns:repeat(3,1fr); border:2px solid var(--line); margin-top:48px; }
-  .pillars div { padding:24px; border-right:2px solid var(--line); }
-  .pillars div:last-child { border-right:0; }
-  .pillars b { display:block; font-size:28px; margin-bottom:6px; }
-  .pillars span { font-size:13px; color:var(--muted); }
-  .series { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:48px; }
-  .card { border:2px solid var(--line); border-radius:12px; padding:24px; display:flex; flex-direction:column; gap:14px; min-height:300px; }
-  .card img { width:84px; height:84px; }
-  .card .icon-dark { display:none; }
-  @media (prefers-color-scheme: dark) { .card .icon-light { display:none; } .card .icon-dark { display:block; } }
-  .card p { font-size:13px; color:var(--muted); }
-  .tag { margin-top:auto; font-size:11px; text-transform:uppercase; letter-spacing:.12em; border:1.5px solid var(--line); border-radius:999px; padding:3px 10px; align-self:flex-start; }
-  .tag.solid { background:var(--fg); color:var(--bg); }
-  .card.locked { border-style:dashed; }
-  .glyph { width:84px; height:84px; border:2px dashed var(--line); border-radius:12px; display:grid; place-items:center; font-size:36px; font-weight:700; }
-  .grid { display:grid; grid-template-columns:repeat(4,1fr); width:180px; border:2px solid var(--line); margin-top:32px; }
-  .grid span { aspect-ratio:1; border:1px solid var(--line); display:grid; place-items:center; font-weight:600; font-size:18px; position:relative; }
-  .grid span[data-c]::before { content:attr(data-c); position:absolute; top:2px; left:4px; font-size:8px; font-weight:400; }
-  .split { display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:center; }
-  .tracker { border:2px solid var(--line); border-radius:12px; padding:24px; font-size:13px; }
-  .row { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px dashed var(--muted); }
-  .row:last-child { border-bottom:0; }
-  .bar { height:8px; border:1.5px solid var(--line); margin-top:6px; }
-  .bar i { display:block; height:100%; background:var(--fg); }
-  footer { padding:40px 0; font-size:12px; color:var(--muted); }
-  footer .wrap { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
-  @media (max-width:760px) {
-    .pillars, .series, .split { grid-template-columns:1fr; }
-    .pillars div { border-right:0; border-bottom:2px solid var(--line); }
-    .pillars div:last-child { border-bottom:0; }
-    nav a:not(:last-child) { display:none; }
-    section { padding:64px 0; }
-    .wrap { padding:0 16px; }
-  }
+  footer { font-size:12px; color:var(--muted); padding-left:max(0px, calc((100vw - 960px) / 2)); }
+  @media (max-width:600px) { body { padding:24px 16px; } }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="#"><span class="mark">H2</span>Head Two</a>
-    <nav><a href="#mission">Mission</a><a href="#squared">Squared</a><a href="#tracker">Tracker</a></nav>
-  </div>
-</header>
-
 <main>
-  <section>
-    <div class="wrap">
-      <div class="label">Head Two</div>
-      <h1>A sharper mind. A clearer path.<span class="cursor"></span></h1>
-      <p class="lead">Productivity apps and maths games for people who like to think.</p>
-    </div>
-  </section>
-
-  <section id="mission">
-    <div class="wrap">
-      <div class="label">Mission</div>
-      <h2>Tools for where you're headed.</h2>
-      <p>Head Two builds tools that help you focus, reason and keep moving toward the goals that matter to you. Every puzzle trains the mind a little, and every app gets you a step closer.</p>
-      <div class="pillars">
-        <div><b>Focus</b><span>Calm, uncluttered tools. No ads, no noise.</span></div>
-        <div><b>Reason</b><span>Pure logic puzzles. Never a guess.</span></div>
-        <div><b>Progress</b><span>Small daily steps toward real goals.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="squared">
-    <div class="wrap">
-      <div class="label">The Squared series</div>
-      <h2>Number grids, built on pure logic.</h2>
-      <p>Squared is our collection of number-grid puzzles. Each one can be solved without guessing, and each one adapts to how you play, so the next puzzle is always a fair challenge.</p>
-      <div class="series">
-        <article class="card">
-          <img class="icon-light" src="assets/alpha-squared-icon.svg" alt="Alpha Squared icon">
-          <img class="icon-dark" src="assets/alpha-squared-icon-inv.svg" alt="">
-          <h3>Alpha Squared</h3>
-          <p>Fill the grid so no number repeats in a row or column, and every cage hits its target. Four sizes from 3×3 to 6×6, with difficulty that adjusts to your rating. Fully offline, with no account and no tracking.</p>
-          <span class="tag solid">iPhone</span>
-        </article>
-        <article class="card locked">
-          <div class="glyph">β²</div>
-          <h3>Beta Squared</h3>
-          <p>A new rule, the same grid. Details soon.</p>
-          <span class="tag">In development</span>
-        </article>
-        <article class="card locked">
-          <div class="glyph">γ²</div>
-          <h3>Gamma Squared</h3>
-          <p>And more after that. The series keeps growing.</p>
-          <span class="tag">Coming later</span>
-        </article>
-      </div>
-      <div class="grid" aria-hidden="true">
-        <span data-c="6×">3</span><span>2</span><span data-c="5+">1</span><span>4</span>
-        <span data-c="2÷">2</span><span>4</span><span data-c="2−">3</span><span>1</span>
-        <span data-c="3−">4</span><span data-c="4+">1</span><span data-c="6×">2</span><span>3</span>
-        <span>1</span><span>3</span><span data-c="2÷">4</span><span>2</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="tracker">
-    <div class="wrap split">
-      <div>
-        <div class="label">Coming soon</div>
-        <h2>A progress tracker for the goals that matter.</h2>
-        <p>Set a direction, take a small step each day, and see how far you've come. The same calm, focused design as our games, applied to the rest of your life.</p>
-      </div>
-      <div class="tracker" aria-hidden="true">
-        <div class="row"><span>Read 12 books</span><span>7/12</span></div>
-        <div class="bar"><i style="width:58%"></i></div>
-        <div class="row" style="margin-top:12px"><span>Run 500 km</span><span>310/500</span></div>
-        <div class="bar"><i style="width:62%"></i></div>
-        <div class="row" style="margin-top:12px"><span>Learn Greek</span><span>day 41</span></div>
-        <div class="bar"><i style="width:34%"></i></div>
-      </div>
-    </div>
-  </section>
+  <h1>Head Two<span class="cursor"></span></h1>
+  <p>Tools for a sharper mind and a clearer path to where you're headed.</p>
+  <p>More soon.</p>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Head Two</span>
-    <span>headtwo.com</span>
-  </div>
-</footer>
+<footer>© 2026 Head Two</footer>
 </body>
 </html>
