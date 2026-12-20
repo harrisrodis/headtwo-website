@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Head Two</title>
+<meta name="description" content="Privacy policy for Head Two apps and this website. Our apps collect no personal data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#ffffff; --fg:#0a0a0a; --muted:#6b6b6b; --line:#0a0a0a; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0a0a0a; --fg:#f2f2f2; --muted:#8a8a8a; --line:#f2f2f2; } }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-padding-top:24px; }
+  body { background:var(--bg); color:var(--fg); font:400 16px/1.6 "Space Grotesk", system-ui, sans-serif; }
+  a { color:var(--fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+  a:hover { background:var(--fg); color:var(--bg); text-decoration:none; }
+  .grid { display:grid; grid-template-columns:repeat(12, 1fr); column-gap:20px; max-width:1200px; margin:0 auto; padding:0 24px; }
+  .bar { grid-column:1/-1; display:flex; justify-content:space-between; padding:20px 0; font:400 12px/1 "JetBrains Mono", monospace; text-transform:uppercase; letter-spacing:.08em; }
+  .bar a { text-decoration:none; }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--fg); margin-right:8px; vertical-align:-1px; }
+  .bar a:hover .dot { background:var(--bg); }
+  .rule { grid-column:1/-1; border-top:4px solid var(--line); }
+  .head { grid-column:1/8; margin-top:56px; }
+  h1 { font:700 clamp(44px, 6vw, 80px)/.9 "Space Grotesk", sans-serif; letter-spacing:-.04em; }
+  .meta { margin-top:16px; font:400 12px/1.4 "JetBrains Mono", monospace; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+  .summary { grid-column:1/8; margin-top:40px; font:500 clamp(20px, 2.2vw, 26px)/1.3 "Space Grotesk", sans-serif; letter-spacing:-.01em; }
+  .toc { grid-column:9/-1; margin-top:56px; align-self:start; font:400 12px/1 "JetBrains Mono", monospace; text-transform:uppercase; letter-spacing:.08em; }
+  .toc p { color:var(--muted); padding-bottom:10px; border-bottom:1px solid var(--line); }
+  .toc ol { list-style:none; }
+  .toc li { border-bottom:1px solid var(--line); }
+  .toc a { display:block; padding:12px 0; text-decoration:none; }
+  section { grid-column:1/-1; display:grid; grid-template-columns:subgrid; margin-top:72px; border-top:1px solid var(--line); padding-top:20px; }
+  section .label { grid-column:1/4; font:400 12px/1.4 "JetBrains Mono", monospace; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+  section .body { grid-column:4/11; }
+  h2 { font:700 clamp(28px, 3.4vw, 40px)/1 "Space Grotesk", sans-serif; letter-spacing:-.03em; margin-bottom:20px; }
+  h3 { font:700 17px/1.3 "Space Grotesk", sans-serif; margin:28px 0 6px; }
+  .body p, .body li { color:var(--muted); max-width:62ch; }
+  .body p + p { margin-top:12px; }
+  .body strong { color:var(--fg); font-weight:500; }
+  .body ul { margin:10px 0 0 1.1em; }
+  .body li + li { margin-top:6px; }
+  footer { grid-column:1/-1; margin-top:120px; padding:20px 0 32px; border-top:4px solid var(--line); font:400 12px/1 "JetBrains Mono", monospace; display:flex; justify-content:space-between; gap:16px; color:var(--muted); }
+  footer nav { display:flex; gap:20px; }
+  footer a { color:var(--muted); text-decoration:none; }
+  footer a:hover { color:var(--bg); background:var(--fg); }
+  @media (max-width:760px) {
+    .grid { padding:0 16px; }
+    .head, .summary, .toc, section .label, section .body { grid-column:1/-1; }
+    .toc { margin-top:40px; }
+    section { margin-top:56px; }
+    section .label { margin-bottom:12px; }
+  }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="bar"><a href="/"><span class="dot"></span>Head Two</a></div>
+  <div class="rule"></div>
+
+  <div class="head">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective December 20, 2026</p>
+  </div>
+  <p class="summary">The short version: our apps don’t collect or share any personal data. What you do in them stays on your device.</p>
+
+  <nav class="toc" aria-label="Contents">
+    <p>Contents</p>
+    <ol>
+      <li><a href="#apps">All Head Two apps</a></li>
+      <li><a href="#alpha-squared">Alpha Squared</a></li>
+      <li><a href="#n-plus-1">N+1</a></li>
+      <li><a href="#website">This website</a></li>
+      <li><a href="#contact">Changes &amp; contact</a></li>
+    </ol>
+  </nav>
+
+  <section id="apps">
+    <div class="label">01</div>
+    <div class="body">
+      <h2>All Head Two apps</h2>
+      <p>This policy covers the apps published by Head Two on the App Store. We built them to work without knowing who you are.</p>
+      <ul>
+        <li><strong>No accounts.</strong> You never sign up or log in.</li>
+        <li><strong>No data collection.</strong> We don’t collect personal information, usage data, identifiers or location.</li>
+        <li><strong>No ads, analytics or tracking.</strong> Our apps contain no advertising, analytics or tracking code, and we don’t track you across other apps or websites.</li>
+        <li><strong>On-device storage only.</strong> Your progress and settings are saved on your device. They are never sent to us. Deleting the app deletes them.</li>
+        <li><strong>No selling or sharing.</strong> We have no personal data, so we have nothing to sell or share.</li>
+      </ul>
+      <h3>Purchases</h3>
+      <p>Purchases are handled entirely by Apple through the App Store. We never see your name, Apple ID or payment details. Apple only tells the app whether an item has been purchased, so it can unlock it. Apple’s handling of your data is described in <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+      <h3>Crash reports</h3>
+      <p>If you choose to share analytics with app developers in your device settings, Apple may give us anonymous crash reports and usage statistics. They do not identify you. You can turn this off at any time in Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p>
+      <h3>Children</h3>
+      <p>Because our apps collect no personal data, they collect none from children either. They’re suitable for everyone.</p>
+    </div>
+  </section>
+
+  <section id="alpha-squared">
+    <div class="label">02</div>
+    <div class="body">
+      <h2>Alpha Squared</h2>
+      <p>Alpha Squared saves your puzzle progress and settings locally on your device.</p>
+      <p>It offers an optional one-time in-app purchase that unlocks unlimited puzzles. The purchase is processed by Apple, and whether you own it is saved on your device. Alpha Squared doesn’t connect to any server operated by us.</p>
+    </div>
+  </section>
+
+  <section id="n-plus-1">
+    <div class="label">03</div>
+    <div class="body">
+      <h2>N+1</h2>
+      <p>N+1 stores your goals and their history locally on your device. Nothing is sent to us.</p>
+      <p>N+1 is still in development. If anything about how it handles your data changes before release, we will update this section first.</p>
+    </div>
+  </section>
+
+  <section id="website">
+    <div class="label">04</div>
+    <div class="body">
+      <h2>This website</h2>
+      <p>headtwo.com uses no cookies, analytics or tracking. Like any website, it is served by a hosting provider (Cloudflare), which processes your IP address to deliver the page and protect it from abuse. Fonts are loaded from Google Fonts, which also receives your IP address when the page loads.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="label">05</div>
+    <div class="body">
+      <h2>Changes &amp; contact</h2>
+      <p>If this policy changes, we will update it on this page and change the effective date above.</p>
+      <p>Questions about privacy, or about anything else? Email us at <a href="mailto:hi@headtwo.com">hi@headtwo.com</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Head Two</span>
+    <nav><a href="/privacy/">Privacy</a><a href="mailto:hi@headtwo.com">Contact</a></nav>
+  </footer>
+</div>
+</body>
+</html>
