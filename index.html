@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Head Two</title>
-<meta name="description" content="Tools for a sharper mind and a clearer path to where you're headed.">
+<meta name="description" content="A short list of simple digital tools and games that are accessible, affordable and pleasant to use. No ads, no subscriptions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -15,9 +15,15 @@
   html, body { height:100%; }
   body { background:var(--bg); color:var(--fg); font:400 15px/1.7 "JetBrains Mono", ui-monospace, monospace;
          display:flex; flex-direction:column; justify-content:space-between; padding:32px 24px; }
-  main { max-width:560px; margin:auto 0; padding-left:max(0px, calc((100vw - 960px) / 2)); }
+  main { max-width:620px; margin:auto 0; padding-bottom:48px; padding-left:max(0px, calc((100vw - 960px) / 2)); }
   h1 { font-size:20px; font-weight:700; letter-spacing:-.02em; margin-bottom:16px; }
-  p { color:var(--muted); }
+  p { color:var(--muted); margin-bottom:16px; }
+  p strong { color:var(--fg); font-weight:700; }
+  .apps { list-style:none; margin-top:40px; display:grid; gap:28px; }
+  h2 { font-size:15px; font-weight:700; margin-bottom:4px; }
+  h2 .n { color:var(--muted); font-weight:400; margin-right:.6em; }
+  .apps p { margin-bottom:6px; }
+  .soon { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; }
   .cursor { display:inline-block; width:.55em; height:1em; background:var(--fg); vertical-align:-.15em; margin-left:.2em; animation:blink 1.1s steps(1) infinite; }
   @keyframes blink { 50% { opacity:0; } }
   footer { font-size:12px; color:var(--muted); padding-left:max(0px, calc((100vw - 960px) / 2)); }
@@ -27,8 +33,20 @@
 <body>
 <main>
   <h1>Head Two<span class="cursor"></span></h1>
-  <p>Tools for a sharper mind and a clearer path to where you're headed.</p>
-  <p>More soon.</p>
+  <p>Something is profoundly broken in the state of apps and games. At one end of the spectrum, we see ads that pollute their user experience and distort the incentives behind their design. At the other end, we see absurd subscriptions that demand recurring payments for even the simplest of tools. Software has never been cheaper to build, yet, one way or another, people are expected to pay for it indefinitely.</p>
+  <p>In our heads, software creation should work a little differently. We aim to bet on it by building a short list of simple digital tools and games that are accessible, affordable and pleasant to use. No tricks, no hidden terms. Primarily for ourselves to use and enjoy. And for all of you who happen to share our design choices and priorities. Ultimately, we hope to inspire the most curious among you to build your own apps as we <strong>head to a new era of personal software</strong>.</p>
+  <ul class="apps">
+    <li>
+      <h2><span class="n">1.</span>N+1</h2>
+      <p>N+1 is a simple goal tracker for getting things done, one more time, every time.</p>
+      <span class="soon">Coming soon to the App Store</span>
+    </li>
+    <li>
+      <h2><span class="n">2.</span>Alpha Squared</h2>
+      <p>A calm sudoku-like puzzle with a twist: simple math clues guide every number you place.</p>
+      <span class="soon">Coming soon to the App Store</span>
+    </li>
+  </ul>
 </main>
 <footer>© 2026 Head Two</footer>
 </body>
